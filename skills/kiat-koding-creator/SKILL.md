@@ -78,6 +78,10 @@ Lesson bodies, codelab steps and Submission briefs are Markdown with GitHub tabl
 - `create_image_upload` gives a curl command with a one-hour token to upload a screenshot from this machine (JPG, PNG or WebP up to 10 MB). It returns the Markdown to put in the lesson.
 - Crop screenshots to what matters. Never show secrets such as tokens, keys or passwords, or other people's private data.
 
+## Promotion kit
+
+When the creator asks for promotion material, write the course's promotion kit (the admin's Promosi tab) with `get_promo_kit` and `update_promo_kit`. The admin draws the Instagram carousel and the poster from it, and the creator downloads the PNGs there. See [references/promo.md](references/promo.md).
+
 ## Before handing over
 
 - Every lesson has content, and every codelab step has an honest minute estimate.
