@@ -26,7 +26,8 @@ Kiat Koding is an Indonesian course platform for programmers. Instructors build 
 ## Course info
 
 - `title`: the skill or result the learner gets, in plain words. No hype.
-- `summary`: one or two sentences on what the learner builds or can do afterwards. It shows in search results and link previews.
+- `summary`: one or two sentences on what the learner builds or can do afterwards. It shows in the catalog, link previews and, without `seo_description`, search results.
+- `seo_title` and `seo_description`: what Google shows, when the words people search for differ from the course's own title ("Tutorial MCP Server" for "Bikin MCP Server Sendiri"). At most 70 and 160 characters, plain words, no hype. Lessons are closed to search, so the course page is the only page that can rank: put the terms people search for in the summary, "Tentang kelas" and the benefits too, in normal sentences.
 - `description` ("Tentang kelas"): Markdown. Who it is for, what they build, how the course is taught, what they need.
 - `benefits` ("Yang kamu pelajari"): 4 to 8 concrete outcomes, each starting with a verb. They also print on the certificate's second page, so keep each one under about 120 characters.
 - `requirements` ("Siapkan dulu"), `audience` ("Cocok buat"), `materials` ("Isi paket"): short lists.
